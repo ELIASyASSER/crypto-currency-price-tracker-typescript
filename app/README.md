@@ -4,7 +4,7 @@
 **How to run locally**
 ```
 git clone <repo>
+cd app
 npm install
-npm  run dev 
+ npm  run dev 
 ```
-[live demo](https://todolist-ts-eym.vercel.app/)
