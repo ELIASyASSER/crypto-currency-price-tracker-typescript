@@ -1,5 +1,5 @@
-# todo list app using typescript + React + vite
-## i used UseReducer for state management
+# crypto currency price tracker app using typescript + React + vite
+
 
 **How to run locally**
 ```
